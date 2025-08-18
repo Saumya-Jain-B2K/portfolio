@@ -1,6 +1,6 @@
 import project1 from "../assets/projects/project1.png";
 import project2 from "../assets/projects/project2.png";
-import project3 from "../assets/projects/project-3.webp";
+import project3 from "../assets/projects/project3.png";
 import project4 from "../assets/projects/project4.png";
 
 export const HERO_CONTENT = `I am a passionate frontend developer with strong expertise in HTML, CSS, JavaScript, and React, along with a growing skill set in backend technologies like Python, SQL, and C. I have hands-on experience creating responsive and visually appealing web applications, including projects like e-commerce sites, landing pages, and service-based websites. My focus is on building clean, user-friendly interfaces and continuously expanding my knowledge to become a proficient full stack developer.`;
@@ -32,6 +32,8 @@ export const PROJECTS = [
     description:
       "A fully functional e-commerce website with features like product listing, shopping cart, and user authentication.",
     technologies: ["HTML", "CSS", "React.js", "Node.js", "MongoDB"],
+    liveUrl: "https://hook-ndb7.vercel.app",
+    githubUrl: "https://github.com/Saumya-Jain-B2K/hook",
   },
   {
     title: "Interactive Gaming Hub",
@@ -39,13 +41,17 @@ export const PROJECTS = [
     description:
       "Developed a responsive and visually engaging gaming landing page that showcases multiple games with interactive UI components. Implemented modern frontend technologies to create a seamless user experience across devices, focusing on intuitive navigation, dynamic content presentation, and appealing animations to enhance user engagement",
     technologies: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "http://another-gaming-website.vercel.app",
+    githubUrl: "https://github.com/Saumya-Jain-B2K/another-gaming-website",
   },
   {
     title: "Portfolio Website",
     image: project3,
     description:
       "A personal portfolio website showcasing projects, skills, and contact information.",
-    technologies: ["HTML", "CSS", "React", "TailwindCSS"],
+    technologies: ["HTML", "CSS", "React", "JavaScript", "TailwindCSS"],
+    liveUrl: "https://saumyajainportfolio.vercel.app",
+    githubUrl: "https://github.com/Saumya-Jain-B2K/portfolio",
   },
   {
     title: "Responsive Taxi Booking Landing Page",
@@ -53,6 +59,8 @@ export const PROJECTS = [
     description:
       "Designed and developed a responsive taxi booking landing page with a clean layout, intuitive navigation, and clear call-to-action sections. The page highlights service benefits, ensures seamless viewing on all devices, and delivers a professional, conversion-focused user experience.",
     technologies: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://taxi-service-wepage.vercel.app",
+    githubUrl: "https://github.com/Saumya-Jain-B2K/taxi-service-wepage",
   },
 ];
 
